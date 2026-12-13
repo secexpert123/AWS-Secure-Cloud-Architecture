@@ -56,6 +56,6 @@ stage2-rds.md           Step 2: RDS MySQL, app-sg to db-sg   (screenshots s2-*.p
 stage3-serverless.md    Step 3: API Gateway, Lambda, DynamoDB (screenshots s3-*.png, lambda_function.py)
 security-review.md      Security review
 cost-and-region.md      Cost and region
-decisions.md            Decisions
-```
+
+
 
