@@ -59,8 +59,3 @@ cost-and-region.md      Cost and region
 decisions.md            Decisions
 ```
 
-## Next
-
-- Step 4: rebuild the step 3 stack with CloudFormation (one command to create, one to delete), then a deploy pipeline.
-
-Built by Amrita Singh.
