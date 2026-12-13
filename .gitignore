@@ -1,0 +1,13 @@
+# Never commit credentials or keys
+*.pem
+*.key
+.aws/
+.env
+credentials
+config.local
+
+# Course documents stay out of the repo
+*.docx
+*.pdf
+
+.DS_Store
