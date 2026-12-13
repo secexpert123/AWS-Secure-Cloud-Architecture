@@ -36,7 +36,7 @@ A small company's IT, built in three steps. Each step gives the company less to 
 5. **Multi-AZ and secrets in Secrets Manager** instead of a single-AZ database and a typed password.
 6. **Choose Stockholm (`eu-north-1`)** for a real Swedish customer: lower latency and the data stays in the EU.
 
-Details and the reasoning are in [docs/security-review.md](security-review.md), [docs/cost-and-region.md](cost-and-region.md) and [docs/decisions.md](decisions.md).
+Details and the reasoning are in [security-review.md](security-review.md), [cost-and-region.md](cost-and-region.md) and [decisions.md](decisions.md).
 
 ## Limits
 
@@ -56,6 +56,5 @@ stage2-rds.md           Step 2: RDS MySQL, app-sg to db-sg   (screenshots s2-*.p
 stage3-serverless.md    Step 3: API Gateway, Lambda, DynamoDB (screenshots s3-*.png, lambda_function.py)
 security-review.md      Security review
 cost-and-region.md      Cost and region
-
-
-
+decisions.md            Decisions
+```
